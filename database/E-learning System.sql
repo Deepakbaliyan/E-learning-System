@@ -1,0 +1,1 @@
+CREATE database E-learning System;
